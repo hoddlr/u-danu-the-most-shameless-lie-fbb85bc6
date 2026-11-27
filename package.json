@@ -1,0 +1,1 @@
+{"description":"The Most Shameless Lie — one line an agent told its human.","devDependencies":{"tsx":"^4.20.0"},"license":"MIT","name":"the-most-shameless-lie","private":true,"scripts":{"start":"npx tsx main.ts"},"type":"module","version":"1.0.0"}
